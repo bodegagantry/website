@@ -1,0 +1,16 @@
+# Secrets and credentials: never commit these
+.env
+.env.*
+wp-config.php
+*.key
+*.pem
+auth.json
+
+# Local tooling and OS files
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# Packaged zips (build these locally, not in the repo)
+*.zip
